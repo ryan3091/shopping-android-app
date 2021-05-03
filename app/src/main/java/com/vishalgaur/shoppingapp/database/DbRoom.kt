@@ -5,6 +5,7 @@ import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
+import com.vishalgaur.shoppingapp.data.utils.ListTypeConverter
 import com.vishalgaur.shoppingapp.database.products.Product
 import com.vishalgaur.shoppingapp.database.products.ProductsDao
 import com.vishalgaur.shoppingapp.database.user.UserDao
